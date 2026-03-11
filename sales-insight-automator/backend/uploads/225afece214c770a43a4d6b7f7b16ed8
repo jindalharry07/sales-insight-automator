@@ -1,0 +1,25 @@
+Date,Product_Category,Region,Units_Sold,Unit_Price,Revenue,Status
+2026-01-03,Electronics,North,120,1000,120000,Shipped
+2026-01-05,Electronics,West,90,1150,103500,Delivered
+2026-01-08,Furniture,South,35,700,24500,Shipped
+2026-01-10,Home Appliances,East,50,450,22500,Delivered
+2026-01-12,Electronics,North,150,1200,180000,Shipped
+2026-01-15,Furniture,West,40,650,26000,Cancelled
+2026-01-18,Electronics,South,110,1050,115500,Delivered
+2026-01-20,Electronics,East,80,1100,88000,Delivered
+2026-01-25,Home Appliances,North,60,420,25200,Shipped
+2026-02-02,Furniture,South,55,720,39600,Delivered
+2026-02-05,Electronics,West,140,1250,175000,Shipped
+2026-02-10,Home Appliances,East,45,400,18000,Cancelled
+2026-02-15,Electronics,North,210,1250,262500,Delivered
+2026-02-18,Furniture,West,30,600,18000,Shipped
+2026-02-20,Electronics,South,160,1150,184000,Delivered
+2026-02-25,Home Appliances,North,75,430,32250,Shipped
+2026-03-01,Electronics,East,95,1180,112100,Delivered
+2026-03-05,Furniture,South,48,680,32640,Shipped
+2026-03-08,Home Appliances,West,52,410,21320,Delivered
+2026-03-10,Electronics,West,95,1150,109250,Shipped
+2026-03-12,Electronics,North,180,1220,219600,Delivered
+2026-03-15,Furniture,East,42,690,28980,Shipped
+2026-03-18,Home Appliances,South,65,440,28600,Delivered
+2026-03-20,Electronics,West,130,1200,156000,Shipped
